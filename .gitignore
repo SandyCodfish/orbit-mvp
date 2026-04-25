@@ -10,6 +10,8 @@ backend/data/matches.json
 backend/data/threads.json
 backend/data/quests.json
 backend/data/scores/
+backend/data/demoers/*.distilled.json
+backend/data/demoers/*.raw.json
 scripts/_inputs/
 
 # build artifacts
