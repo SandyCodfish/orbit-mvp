@@ -12,6 +12,7 @@ import { matchesRouter } from './routes/matches';
 import { questsRouter } from './routes/quests';
 import { threadsRouter } from './routes/threads';
 import { monitorRouter } from './routes/monitor';
+import { devScoreRouter } from './routes/devScore';
 import type { User } from './types/user';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -49,6 +50,11 @@ setInterval(() => {
 }, 15_000);
 
 seedDemo(DATA_DIR);
+
+if (process.env.NODE_ENV !== 'production') {
+  const scriptsDir = resolve(__dirname, '..', '..', 'scripts');
+  app.use('/api', devScoreRouter(DATA_DIR, scriptsDir));
+}
 
 const port = Number(process.env.PORT ?? 3001);
 app.listen(port, () => console.log(`[orbit-backend] listening on :${port} | data=${DATA_DIR}`));
