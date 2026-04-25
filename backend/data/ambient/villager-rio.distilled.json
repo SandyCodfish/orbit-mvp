@@ -1,0 +1,18 @@
+{
+  "source": "rednote",
+  "sourceUserId": "seed-rio",
+  "displayName": "Rio",
+  "bioSummary": "Indie game dev · vinyl shop regular · cooks for friends every Sunday",
+  "interests": [
+    { "tag": "gaming", "cn": "游戏", "evidence": "weekly devlogs from a Godot project", "weight": 0.9 },
+    { "tag": "cooking", "cn": "做饭", "evidence": "Sunday supper photo essays", "weight": 0.85 },
+    { "tag": "vinyl", "cn": "黑胶", "evidence": "30+ records reviewed, jazz heavy", "weight": 0.75 },
+    { "tag": "live music", "cn": "现场音乐", "evidence": "Yue Space, Modernsky shows", "weight": 0.6 },
+    { "tag": "film photography", "cn": "胶片", "evidence": "Portra 400 weekend rolls", "weight": 0.55 }
+  ],
+  "vibe": "calm hands, full kitchen; the friend who always remembers what you ordered last time",
+  "lookingForSignals": ["creative", "cook-friend", "vinyl-collector", "platonic-friend"],
+  "locationAnchors": ["Modernsky Lab", "Yue Space", "Gulou"],
+  "languageRegister": "warm, image-led, bilingual EN+ZH",
+  "distilledAt": "2026-04-25T15:00:00Z"
+}

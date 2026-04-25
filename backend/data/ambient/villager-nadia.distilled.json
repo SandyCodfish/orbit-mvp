@@ -1,0 +1,18 @@
+{
+  "source": "rednote",
+  "sourceUserId": "seed-nadia",
+  "displayName": "Nadia",
+  "bioSummary": "Early-stage VC · ex-product at a unicorn · Tsinghua MBA",
+  "interests": [
+    { "tag": "investing", "cn": "投资", "evidence": "hardware + AI infra deal threads", "weight": 0.95 },
+    { "tag": "product strategy", "cn": "产品策略", "evidence": "case studies on D2C and B2B SaaS", "weight": 0.8 },
+    { "tag": "running", "cn": "跑步", "evidence": "5k splits in Chaoyang Park", "weight": 0.65 },
+    { "tag": "specialty coffee", "cn": "精品咖啡", "evidence": "morning espresso routine", "weight": 0.6 },
+    { "tag": "founder dinners", "cn": "创业聚餐", "evidence": "host posts twice a month", "weight": 0.55 }
+  ],
+  "vibe": "decides fast, has receipts; the founder dinner regular",
+  "lookingForSignals": ["founder", "vc", "specialty-coffee-nerd", "product-builder"],
+  "locationAnchors": ["Chaoyang Park", "Sanlitun", "Tsinghua"],
+  "languageRegister": "direct, bilingual EN+ZH, startup-fluent",
+  "distilledAt": "2026-04-25T15:00:00Z"
+}

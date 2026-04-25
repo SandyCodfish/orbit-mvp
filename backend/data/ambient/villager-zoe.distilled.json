@@ -1,0 +1,18 @@
+{
+  "source": "rednote",
+  "sourceUserId": "seed-zoe",
+  "displayName": "Zoe",
+  "bioSummary": "Comparative literature PhD · runs a tiny zine · obsessive note-taker",
+  "interests": [
+    { "tag": "literature", "cn": "文学", "evidence": "weekly book column, bilingual close-reads", "weight": 0.95 },
+    { "tag": "writing", "cn": "写作", "evidence": "self-published zine + Substack", "weight": 0.85 },
+    { "tag": "tea houses", "cn": "茶馆", "evidence": "afternoons at Lao She, Yu garden", "weight": 0.7 },
+    { "tag": "languages", "cn": "语言", "evidence": "Italian + Japanese learning posts", "weight": 0.65 },
+    { "tag": "art museums", "cn": "美术馆", "evidence": "UCCA + 798 visits", "weight": 0.5 }
+  ],
+  "vibe": "slow, generous reader; the kind who underlines pencil-only",
+  "lookingForSignals": ["quiet-reader", "literature-grad", "writer", "platonic-friend"],
+  "locationAnchors": ["The Bookworm", "UCCA Center for Contemporary Art", "Lao She Tea House"],
+  "languageRegister": "literary, bilingual EN+ZH, soft",
+  "distilledAt": "2026-04-25T15:00:00Z"
+}

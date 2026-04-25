@@ -1,0 +1,18 @@
+{
+  "source": "rednote",
+  "sourceUserId": "seed-mira",
+  "displayName": "Mira",
+  "bioSummary": "Coffee nerd · weekends at indie roasters · UCSD biochem dropout turned founder",
+  "interests": [
+    { "tag": "specialty coffee", "cn": "精品咖啡", "evidence": "12 posts at independent coffee shops in Beijing", "weight": 0.95 },
+    { "tag": "photography", "cn": "摄影", "evidence": "film photo posts every weekend", "weight": 0.8 },
+    { "tag": "reading", "cn": "阅读", "evidence": "Bookworm visits, philosophy quotes", "weight": 0.7 },
+    { "tag": "biotech", "cn": "生物科技", "evidence": "side project posts about CRISPR + diagnostics", "weight": 0.65 },
+    { "tag": "vinyl", "cn": "黑胶", "evidence": "shop visits in Sanlitun", "weight": 0.55 }
+  ],
+  "vibe": "you read more than you post; quietly building something interesting",
+  "lookingForSignals": ["founder", "specialty-coffee-nerd", "literature-grad", "biotech"],
+  "locationAnchors": ["Metal Hands Coffee", "The Bookworm", "Sanlitun"],
+  "languageRegister": "playful, bilingual EN+ZH, music-heavy",
+  "distilledAt": "2026-04-25T15:00:00Z"
+}

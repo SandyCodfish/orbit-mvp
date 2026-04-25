@@ -1,0 +1,18 @@
+{
+  "source": "rednote",
+  "sourceUserId": "seed-kenji",
+  "displayName": "Kenji",
+  "bioSummary": "Climber · backend engineer at a YC company · ramen enthusiast",
+  "interests": [
+    { "tag": "climbing", "cn": "攀岩", "evidence": "30+ posts at Pekarock and outdoor crags", "weight": 0.95 },
+    { "tag": "engineering", "cn": "工程", "evidence": "system design diagrams, Rust code snippets", "weight": 0.85 },
+    { "tag": "ramen", "cn": "拉面", "evidence": "ramen reviews across Beijing", "weight": 0.75 },
+    { "tag": "anime", "cn": "动漫", "evidence": "Studio Ghibli rewatches, mecha threads", "weight": 0.6 },
+    { "tag": "fitness", "cn": "健身", "evidence": "deadlift PRs, climbing-focused training", "weight": 0.55 }
+  ],
+  "vibe": "lifts heavy, ships heavy; knows where every good ramen shop is",
+  "lookingForSignals": ["weekend-climber", "engineer", "founder", "anime-friend"],
+  "locationAnchors": ["Pekarock", "Sanlitun", "Wudaokou"],
+  "languageRegister": "terse, technical, JP+EN+ZH",
+  "distilledAt": "2026-04-25T15:00:00Z"
+}

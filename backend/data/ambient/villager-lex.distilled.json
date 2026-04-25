@@ -1,0 +1,18 @@
+{
+  "source": "rednote",
+  "sourceUserId": "seed-lex",
+  "displayName": "Lex",
+  "bioSummary": "Designer at a fintech · weekend cyclist · taking Mandarin seriously",
+  "interests": [
+    { "tag": "design systems", "cn": "设计系统", "evidence": "Figma component teardowns", "weight": 0.9 },
+    { "tag": "cycling", "cn": "骑行", "evidence": "weekend rides to Miyun reservoir", "weight": 0.85 },
+    { "tag": "languages", "cn": "语言", "evidence": "HSK6 progress journals", "weight": 0.7 },
+    { "tag": "art museums", "cn": "美术馆", "evidence": "M Woods + Today Art Museum visits", "weight": 0.6 },
+    { "tag": "specialty coffee", "cn": "精品咖啡", "evidence": "espresso pull videos", "weight": 0.55 }
+  ],
+  "vibe": "tidy taste, big-but-quiet ambition",
+  "lookingForSignals": ["design-curator", "weekend-cyclist", "language-partner"],
+  "locationAnchors": ["M Woods", "Sanlitun", "Miyun"],
+  "languageRegister": "calm, bilingual EN+ZH, slightly nerdy",
+  "distilledAt": "2026-04-25T15:00:00Z"
+}
