@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import { readJSON, writeJSON } from './lib/store';
 import { isVisible } from './lib/visible';
+import { seedDemo } from './lib/seedDemo';
 import { profileRouter } from './routes/profile';
 import { locationRouter } from './routes/location';
 import { nearbyRouter } from './routes/nearby';
@@ -46,6 +47,8 @@ setInterval(() => {
   }
   if (changed) writeJSON(path, users);
 }, 15_000);
+
+seedDemo(DATA_DIR);
 
 const port = Number(process.env.PORT ?? 3001);
 app.listen(port, () => console.log(`[orbit-backend] listening on :${port} | data=${DATA_DIR}`));
