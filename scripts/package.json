@@ -1,0 +1,21 @@
+{
+  "name": "orbit-scripts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "distill": "tsx distill.ts",
+    "score": "tsx score-pair.ts",
+    "seed:ambient": "tsx seed-ambient.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.15.0",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}

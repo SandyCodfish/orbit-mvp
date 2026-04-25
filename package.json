@@ -1,0 +1,16 @@
+{
+  "name": "orbit-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "concurrently -n FE,BE -c cyan,magenta \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\"",
+    "dev:tunnel": "concurrently -n FE,BE,TUN -c cyan,magenta,yellow \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\" \"cloudflared tunnel --url http://localhost:5173\"",
+    "test": "npm --prefix backend test && npm --prefix frontend test && npm --prefix scripts test",
+    "distill": "npm --prefix scripts run distill --",
+    "score": "npm --prefix scripts run score --",
+    "seed:ambient": "npm --prefix scripts run seed:ambient --"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

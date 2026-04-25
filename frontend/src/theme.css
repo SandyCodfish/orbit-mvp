@@ -1,0 +1,17 @@
+:root {
+  --ink: 26 28 28;                /* #1a1c1c */
+  --surface: 250 249 249;         /* #faf9f9 */
+  --surface-2: 235 233 228;
+  --surface-3: 215 212 204;
+  --surface-4: 190 186 178;
+  --primary: 34 109 0;            /* #226d00 */
+  --primary-fill: 158 249 119;    /* #9ef977 */
+  --primary-mid: 95 175 60;
+  --secondary: 110 76 38;
+  --secondary-fill: 222 188 140;
+  --accent: 251 192 45;           /* #fbc02d */
+  --danger: 186 26 26;            /* #ba1a1a */
+  --map-bg: 85 170 51;            /* #55aa33 */
+}
+
+@font-face { font-family: 'Space Grotesk'; src: local('Space Grotesk'); }

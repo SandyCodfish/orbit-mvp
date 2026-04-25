@@ -1,0 +1,22 @@
+@import './theme.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { @apply h-full; }
+  body { @apply font-body bg-surface-2 text-ink antialiased; }
+}
+
+@layer components {
+  .t-h1 { @apply font-display text-[34px] font-bold tracking-tight; }
+  .t-h2 { @apply font-display text-[24px] font-bold; }
+  .t-h3 { @apply font-display text-[18px] font-bold; }
+  .t-label { @apply font-display text-[11px] font-bold uppercase tracking-[0.12em]; }
+  .t-body { @apply font-body text-[14px] leading-[1.55]; }
+  .t-body-sm { @apply font-body text-[12px] leading-[1.5]; }
+
+  .block { @apply bg-surface border-[3px] border-ink shadow-block relative; box-shadow: inset 2px 2px 0 0 rgba(255,255,255,0.6), 3px 3px 0 0 rgb(var(--ink)); }
+  .block-flat { @apply bg-surface border-[4px] border-ink; }
+  .block-inset { @apply bg-surface-3 border-[3px] border-ink; box-shadow: inset 2px 2px 0 0 rgba(0,0,0,0.18); }
+}
