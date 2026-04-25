@@ -11,3 +11,10 @@ backend/data/threads.json
 backend/data/quests.json
 backend/data/scores/
 scripts/_inputs/
+
+# build artifacts
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vitest.config.js
+frontend/tailwind.config.js
+frontend/postcss.config.cjs
